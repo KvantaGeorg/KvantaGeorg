@@ -9,9 +9,3 @@
 <br><br>
 
 <img src="assets/believe.svg" width="460" alt="Ted Lasso slapping the Believe sign">
-
-<br><br>
-
-<a href="https://www.linkedin.com/in/georgkvantaliani">
-  <img src="assets/linkedin.svg" alt="open linkedin.com/in/georgkvantaliani">
-</a>
